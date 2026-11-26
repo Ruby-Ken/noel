@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Thiệp Giáng sinh 圣诞贺卡 🎄</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Dancing+Script:wght@600&family=Pacifico&family=Ma+Shan+Zheng&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sky"></div>
+<div class="lights" id="lights"></div>
+<div class="sleigh" id="sleigh">🦌🦌🛷</div>
+<canvas id="fx"></canvas>
+
+<!-- BÌA THIỆP / 封面 -->
+<section class="cover" id="cover">
+  <h1 class="bi"><span class="vi">Thiệp Giáng sinh</span><span class="zh">圣诞贺卡</span></h1>
+  <p class="bi"><span class="vi">Có một lời chúc đang chờ bạn bên trong 🎁</span><span class="zh">里面有一份祝福在等你</span></p>
+  <input class="name-in" id="name" type="text" maxlength="24" placeholder="Nhập tên của bạn · 请输入你的名字" autocomplete="given-name">
+  <button class="hold" id="hold" disabled aria-label="Giữ để mở thiệp · 按住打开贺卡">
+    <svg viewBox="0 0 140 140"><circle class="track" cx="70" cy="70" r="65" fill="none" stroke-width="6"/><circle class="bar" id="bar" cx="70" cy="70" r="65" fill="none" stroke-width="6"/></svg>
+    <span class="face">🎄</span>
+  </button>
+  <div class="hint bi" id="hint"><span class="vi"></span><span class="zh"></span></div>
+</section>
+
+<!-- BÊN TRONG / 内页 -->
+<main class="inside locked" id="inside">
+  <div class="wrap">
+
+    <section class="intro">
+      <canvas class="tree" id="tree" aria-label="Cây thông bằng chữ · 文字圣诞树"></canvas>
+      <div class="down" id="down">⌄</div>
+    </section>
+
+    <section class="letter" id="letter">
+      <div class="star">⭐</div>
+      <div class="to bi"><span class="vi" id="toVi"></span><span class="zh" id="toZh"></span></div>
+      <div class="paper"><div id="wish"></div></div>
+
+      <div class="thanks bi" id="thanks">
+        <h2><span class="vi">Cảm ơn bạn</span><span class="zh">谢谢你</span></h2>
+        <p class="vi" id="thanksVi"></p>
+        <p class="zh" id="thanksZh"></p>
+        <div class="sign" id="sign"></div>
+      </div>
+
+      <div class="wishbox bi" id="wishbox" hidden>
+        <h2><span class="vi">Gửi điều ước 🌠</span><span class="zh">许个愿吧</span></h2>
+        <textarea id="wishText" maxlength="300" rows="3" placeholder="Viết điều ước của bạn… · 写下你的愿望…"></textarea>
+        <button id="wishSend" type="button">Gửi đi · 发送 ✨</button>
+        <div class="wishmsg" id="wishMsg"></div>
+      </div>
+
+      <div class="tip bi"><span class="vi">Chạm bất kỳ đâu để thả phép màu ✨</span><span class="zh">点击屏幕任意处，洒下魔法</span></div>
+    </section>
+
+  </div>
+</main>
+
+<button class="music" id="music" aria-label="Bật/tắt nhạc · 音乐开关">🔔</button>
+
+<script src="script.js"></script>
+</body>
+</html>
